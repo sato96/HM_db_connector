@@ -1,7 +1,7 @@
 [tool.poetry]
 name = "HM_db_connector"
 version = "0.1.2"
-description = "A lightweight MySQL database connector for microservices architecture"
+description = "A lightweight MySQL database connector for microservices architecture in the HomeManager systme"
 authors = ["sato96 <samtozzi.st@gmail.com>"]
 license = "MIT"
 readme = "README.md"
