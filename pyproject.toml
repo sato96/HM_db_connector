@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "HM_db_connector"
-version = "0.1.0"
+version = "0.1.2"
 description = "A lightweight MySQL database connector for microservices architecture"
 authors = ["sato96 <samtozzi.st@gmail.com>"]
 license = "MIT"

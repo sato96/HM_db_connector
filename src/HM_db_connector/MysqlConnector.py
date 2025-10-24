@@ -14,7 +14,15 @@ class MysqlConnector:
         self._password = password
         self._connection = None
 
+    def _connect(self):
+        self._connection = mysql.connector.connect(host=self._host,
+                                                database=self._database,
+                                                user=self._username,
+                                                password=self._password)
+
     def query(self, text: str) -> List[Dict[str, Any]]:
+        result = None
+        r = None
         try:
             self._connect()
             if self._connection.is_connected():
