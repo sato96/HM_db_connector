@@ -1,4 +1,4 @@
-from .MysqlConnector import MysqlConnector
+from .MysqlConnector import MysqlConnector, DatabaseError
 
 
-__all__ = ["MysqlConnector"]
+__all__ = ["MysqlConnector", "DatabaseError"]
